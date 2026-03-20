@@ -1,0 +1,5 @@
+'print_if-correct', (0, 70)
+'close_list-correct', (512, 70)
+'squares-correct', (1024, 70)
+'double_eights-correct', (1536, 70)
+'make_onion-correct', (2048, 70)
